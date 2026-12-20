@@ -1,6 +1,6 @@
 <div align="center">
 
-![Brainstorm Trooper](public/assets/hero-banner.jpeg)
+![Brainstorm Trooper](assets/project-house-research-hero.webp)
 
 # Brainstorm Trooper
 
